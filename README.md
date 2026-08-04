@@ -15,69 +15,103 @@ Computer Science and Information Technology student
 * ✉️  You can contact me at [abhilashkm046@gmail.com](mailto:abhilashkm046@gmail.com)
 * 🧠  I'm currently learning Agentic AI and Langchain framework
 
-<table border="0">
-  <tr>
-    <td align="center">
-      <b>Core Languages</b><br><br>
-      <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170">C</a><br>
-      <a href="https://www.oracle.com/java/">Java</a><br>
-      <a href="https://www.python.org/">Python</a>
-    </td>
-    <td align="center">
-      <b>Development Tools</b><br><br>
-      <a href="https://code.visualstudio.com/">VS Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>Web Basics</b><br><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5">HTML5</a><br>
-      <a href="https://www.w3.org/TR/CSS/#css">CSS3</a>
-    </td>
-    <td align="center">
-      <b>Databases</b><br><br>
-      <a href="https://www.mysql.com/">MySQL</a><br>
-      <a href="https://www.oracle.com/uk/index.html">Oracle</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>Design</b><br><br>
-      <a href="https://www.figma.com/">Figma</a>
-    </td>
-    <td align="center">
-      <b>Operating Systems</b><br><br>
-      <a href="https://ubuntu.com/">Ubuntu</a><br>
-      <a href="https://fedoraproject.org/">Fedora</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>DevOps</b><br><br>
-      <a href="https://www.docker.com/">Docker</a><br>
-      <a href="https://kubernetes.io/">Kubernetes</a>
-    </td>
-    <td align="center">
-      <b>Data Science / ML</b><br><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter">Jupyter</a><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib">Matplotlib</a><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/numpy">NumPy</a><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/pandas">Pandas</a><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn">scikit-learn</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>AI / LLM Tools</b><br><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/langchain">LangChain</a><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/ollama">Ollama</a>
-    </td>
-    <td align="center">
-      <b>Computer Vision</b><br><br>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/opencv">OpenCV</a>
-    </td>
-  </tr>
-</table>
+### 🧠 Core Languages
+<p align="left">
+  <a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" />
+  </a>
+  <a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" />
+  </a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" />
+  </a>
+</p>
+
+### 🛠️ Development Tools
+<p align="left">
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" />
+  </a>
+</p>
+
+### 🌐 Web Basics
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" />
+  </a>
+  <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" />
+  </a>
+</p>
+
+### 🗄️ Databases
+<p align="left">
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" />
+  </a>
+  <a href="https://www.oracle.com/uk/index.html" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" alt="Oracle" title="Oracle" width="36" height="36" />
+  </a>
+</p>
+
+### 🎨 Design
+<p align="left">
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" />
+  </a>
+</p>
+
+### 💻 Operating Systems
+<p align="left">
+  <a href="https://ubuntu.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" />
+  </a>
+  <a href="https://fedoraproject.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fedora-colored.svg" alt="Fedora" title="Fedora" width="36" height="36" />
+  </a>
+</p>
+
+### ⚙️ DevOps
+<p align="left">
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" />
+  </a>
+  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36" />
+  </a>
+</p>
+
+### 📊 Data Science & ML
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit-learn" width="40" height="40"/>
+  </a>
+</p>
+
+### 🤖 AI / LLM Tools
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/langchain" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/ollama" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/ollama" alt="Ollama" width="40" height="40"/>
+  </a>
+</p>
+
+
 
 ### Socials
 
